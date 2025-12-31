@@ -18,5 +18,4 @@ A modern **Sign In & Sign Up form with sliding panel animation** built using HTM
 - **JavaScript (Vanilla JS)**  
 - **Font Awesome 6**
 
-## 📂 Folder Structure
 
